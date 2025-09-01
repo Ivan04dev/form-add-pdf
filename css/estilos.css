@@ -1,0 +1,13 @@
+.remove-btn {
+  margin-left: 10px;
+}
+#addBtn {
+  display: none; /* Se mostrará tras validar */
+}
+
+.flex-between {
+  display: flex;
+  /* justify-content: space-evenly; */
+  gap: 2rem;
+  align-items: center;
+}
